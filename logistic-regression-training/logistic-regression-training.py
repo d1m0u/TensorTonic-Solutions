@@ -29,5 +29,4 @@ def train_logistic_regression(X: np.ndarray, y: np.ndarray, lr: float = 0.1, ste
         P = _sigmoid(np.dot(X,w)+b)
         w = w - lr * _w_gradient(X,P,y)
         b = b - lr * _b_gradient(P,y)
-    print(w)
     return w.ravel(), b
